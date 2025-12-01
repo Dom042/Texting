@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header>
+        <div class="logo"><h2>Dja<span>ngo</span></h2></div>
+
+
+        <!-- Nav links -->
+        <nav id="navLinks" class="nav">
+            <ul>
+                <li>
+                    <a href="#">Home</a>
+                </li>
+
+                <li>
+                    <a href="#">About us</a>
+                </li>
+
+                <li>
+                    <a href="#">Contact us</a>
+                </li>
+
+                <li>
+                    <a href="">Services</a>
+                </li>
+
+                <li>
+                    <a href="#">Features</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- Nav ends -->
+
+
+        <!-- Login button -->
+        <a href="#" class="login">Login</a>
+
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </header>
+    <!-- Header ends -->
+
+    <br><br><br>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-sect1">
+            <h2>Discover the <br> World's Hidden <br> Wonders</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vero dicta maxime assumenda, perferendis quam voluptate consequuntur eum nostrum placeat ipsam, quaerat unde iste est corporis accusamus provident repellendus ut doloribus. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatem officia, aperiam dolorem culpa ipsam accusamus unde iste nulla ad eveniet. Quia, molestiae hic! Sit cumque sapiente voluptatem aut officiis amet.</p>
+            <button class="hero-btn">More Info</button>
+        </div>
+
+
+        <!-- Hero-sect2 -->
+        <div class="hero-sect2">
+            <div class="hero-img">
+                <div class="hero-img-sub">
+                    <img class="first-img" src="./img/0251a6a964c3645e328498c8e9ce42b7.jpg" height="565px" width="300px">
+                </div>
+            </div>
+
+                <!-- Hero-Grid -->
+            <div class="hero-grid">
+                <div class="sub-grid">
+                    <img class="sub-img" src="./img/08ecc249d5a4b5b5880794fa74ac5d6d - Copy.jpg" width="340px" height="310px" alt="">
+                </div>
+                <div class="sub-grid1">
+
+                    <img class="sub-img" src="./img/45b9abf08c8d4f522e6ce8979d6fc65d.jpg" width="340px" height="310px" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero Ends -->
+
+
+    <!-- SECT -->
+    <section class="sect">
+        <h2>Top Destinations</h2>
+
+        <div class="sect-span">
+            <h4><span>Nigeria</span> 
+                <span>South Africa</span> 
+                <span>USA</span> 
+                <span>Luxemburg</span>
+                <span>Spain</span>
+                <span>France</span>
+                <span>Chile</span>
+                <span>Mexico</span>
+                <span>Brazil</span>
+                <span>China</span>
+                <span>Japan</span>
+                <span>Italy</span>
+                <span>Cuba</span>
+                <span>Germany</span>
+            </h4>
+
+            <button class="sect-btn">More Info</button>
+        </div>
+
+
+        <div class="sect-grid">
+            <div class="sect-sub">
+                <div class="img-sect"><img src="./img/Sect.jpg" alt=""></div>
+
+                <div class="text">
+                     <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                     <h1>China</h1>
+                 </div>
+            </div>
+
+            <div class="sect-sub">
+                 <div class="img-sect"><img src="./img/sect1.jpg" alt=""></div>
+
+                 <div class="text">
+                     <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                     <h1>Spain</h1>
+                 </div>
+            </div>
+
+            <div class="sect-sub">
+                 <div class="img-sect"><img src="./img/sect2.jpg" alt=""></div>
+                 
+                 <div class="text">
+                     <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                     <h1>Italy</h1>
+                 </div>
+            </div>
+
+            <div class="sect-sub">
+                 <div class="img-sect"><img src="./img/sect3.jpg" alt=""></div>
+                
+                 <div class="text">
+                     <h3>Lorem ipsum dolor sit amet consectetur.</h3>
+                     <h1>Turky</h1>
+                 </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECT Ends -->
+
+
+    <!-- STORIES -->
+    <div class="stories">
+        <h2>Latest Stories</h2>
+
+
+        <!-- Stories Grid -->
+        <div class="stories-grid">
+
+            <div class="stories-sub">
+                <div class="stories-img">
+                    <img class="stories-main-img" src="./img/focus.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="stories-sub">
+
+                <div class="stories-sub-grid">
+                    <div class="box"></div>
+                    <div class="box"></div>
+                    <div class="box"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- Srtories Ends -->
+
+
+
+    <!-- Trekker -->
+    <section class="trekker">
+
+    </section>
+
+
+    <div class="miv">
+
+    </div>
+
+
+
+
+
+    <!-- Footer Section -->
+    <footer></footer>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+const navLinks = document.querySelector('.nav ul');
+
+hamburger.addEventListener('click', () => { 
+     if (navLinks.computedStyleMap.display == "flex"){
+        navLinks.computedStyleMap.display = "none";
+    } else {
+        navLinks.computedStyleMap.display = "flex";
+    }
+
+});
+
+    </script>
+</body>
+</html>
